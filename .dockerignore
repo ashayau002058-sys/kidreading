@@ -1,0 +1,25 @@
+# 依赖
+node_modules
+npm-debug.log
+
+# Next.js
+.next
+out
+
+# 生产
+build
+
+# 其他
+.git
+.gitignore
+*.md
+.env*.local
+.DS_Store
+
+# 编辑器
+.vscode
+.idea
+
+# 测试
+coverage
+.nyc_output
